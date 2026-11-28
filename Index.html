@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Meri Jaan Tanishi ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:linear-gradient(135deg,#ffd6e0,#ffe5ec,#fff0f3);color:#4a3538;padding:16px 12px 45px;display:flex;justify-content:center}
+.card{background:#fff;border-radius:26px;padding:20px 15px;max-width:430px;width:100%;box-shadow:0 12px 32px rgba(201,24,74,.16);text-align:center}
+.music{background:#fff0f3;border:1.5px solid #ffb3c1;border-radius:16px;padding:10px 12px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between}
+.bears{font-size:34px;margin-bottom:6px}
+.badge{display:inline-block;background:#ffe5ec;color:#c9184a;font-size:12px;font-weight:700;padding:5px 14px;border-radius:20px;margin-bottom:8px}
+h1{font-size:22px;color:#800f2f;margin-bottom:4px}
+.sub{font-size:13px;color:#7d5a5f;margin-bottom:14px}
+.box{background:#fff8f9;border-left:3.5px solid #ff4d6d;border-radius:16px;padding:14px;text-align:left;font-size:13.5px;line-height:1.65;margin-bottom:14px}
+.box p{margin-bottom:10px}.box p:last-child{margin-bottom:0}
+.promise{background:#fff0f3;border:1.5px dashed #ff4d6d;border-radius:18px;padding:14px;margin-bottom:16px}
+.promise h3{font-size:15px;color:#a4133c;margin-bottom:5px}
+.promise p{font-size:13.5px;line-height:1.55;font-weight:500}
+.g{background:#fff;border:1.5px solid #ffd6e0;border-radius:18px;padding:13px;margin-bottom:14px}
+.g h4{font-size:14.5px;color:#800f2f;margin-bottom:3px}
+.g p{font-size:12px;color:#7d5a5f;margin-bottom:9px}
+.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:8px}
+.tile{font-size:22px;background:#fff8f9;border:1.5px solid #ffb3c1;border-radius:10px;padding:10px 0;cursor:pointer;width:100%}
+.tile.done{background:#ffe5ec;border-color:#ff4d6d}
+.meter{width:100%;height:18px;background:#ffe5ec;border-radius:20px;overflow:hidden;margin:8px 0}
+.fill{height:100%;width:15%;background:#ff4d6d;transition:width .2s}
+.res{background:#fff0f3;border-radius:12px;padding:11px;font-size:13px;font-weight:600;color:#800f2f;margin-bottom:9px;border:1px dashed #ff758f}
+button{font-family:inherit;font-weight:600;cursor:pointer}
+.btn{background:#ff4d6d;color:#fff;border:none;border-radius:12px;padding:10px 18px;font-size:13px}
+.sm{background:#ff4d6d;color:#fff;border:none;border-radius:10px;padding:7px 12px;font-size:12px}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#a4133c;font-weight:700}
+.win{display:none;font-size:13px;font-weight:700;color:#c9184a;margin:6px 0}
+.arena{position:relative;height:100px;margin-top:10px;display:flex;justify-content:center;align-items:center;gap:12px}
+.no{background:#fff;color:#a4133c;border:1.5px solid #ffb3c1;border-radius:12px;padding:10px 18px;font-size:13px;position:relative}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="music">
+    <div style="text-align:left;font-size:12px;color:#800f2f;font-weight:700">🎵 Romantic Piano Tune<div style="font-size:11px;color:#7d5a5f;font-weight:400">Tap Play to listen</div></div>
+    <button type="button" class="sm" id="mBtn" onclick="playMusic()">Play ▶️</button>
+  </div>
+
+  <div class="bears">🐻🥺❤️🐼</div>
+  <div class="badge">20th June • Sirf Tumhare Liye</div>
+  <h1>I'm Really Sorry, Tanishi</h1>
+  <p class="sub">No excuses—just wanted to make you smile again</p>
+
+  <div class="box">
+    <p>Sorry meri jaan, kal raat aise hi aankh lag gayi aur subah bhi dost ke saath chala gaya bina properly baat kiye. Mujhe pata hai tumhe bura laga hoga ki mai tumhe priority nahi de raha, pr sach yeh hai ki <strong>20th June se le kar aaj tak tum hi meri sabse badi priority ho</strong>.</p>
+    <p>Hamari voh tuition wali baatein, tumhara mera sandwich maangna, aur mere bade haath mein tera chhota sa haath—sab kuch mere liye sabse khaas hai. Mai yeh galti phir nahi dohraunga.</p>
+  </div>
+
+  <div class="promise">
+    <h3>Aaj Ka Pakka Vaada 🤝</h3>
+    <p>"Gussa thook do ab... aaj free hote hi poora time sirf tumhara, aur ek special sandwich bhi meri taraf se! 🥪❤️"</p>
+  </div>
+
+  <!-- Game 1 -->
+  <div class="g">
+    <h4>1. Gussa -> Pyaar Tap Game 💖</h4>
+    <p>Tap all 10 angry faces to turn them into hearts!</p>
+    <div class="grid5" id="g1">
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+      <button type="button" class="tile" onclick="pop(this)">😤</button>
+    </div>
+    <div class="win" id="w1">Yay! Saara gussa pyaar mein badal gaya 😊❤️</div>
+    <div class="bar"><span>Hearts: <b id="s1">0</b> / 10</span><button type="button" class="sm" onclick="rst1()">Reset</button></div>
+  </div>
+
+  <!-- Game 2 -->
+  <div class="g">
+    <h4>2. Find Dudu's Hidden Kiss 😘</h4>
+    <p>Tap the gift boxes to find the hidden kiss!</p>
+    <div class="grid5" id="g2">
+      <button type="button" class="tile" onclick="kiss(this,0)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,1)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,2)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,3)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,4)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,5)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,6)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,7)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,8)">🎁</button>
+      <button type="button" class="tile" onclick="kiss(this,9)">🎁</button>
+    </div>
+    <div class="win" id="w2">Mil gaya! Ek tight comfort hug & kiss for you 🐻💋🐼</div>
+    <div class="bar"><span>Tries: <b id="s2">0</b></span><button type="button" class="sm" onclick="rst2()">Reset</button></div>
+  </div>
+
+  <!-- Game 3 -->
+  <div class="g">
+    <h4>3. Bubu & Dudu Love Meter 🌡️</h4>
+    <p>Tap fast to fill our love meter to 100%!</p>
+    <div class="meter"><div class="fill" id="fill"></div></div>
+    <div class="win" id="w3">100% Forever Together! ♾️❤️</div>
+    <div class="bar"><span>Love: <b id="s3">15</b>%</span><button type="button" class="sm" onclick="addLove()">Tap ❤️ +20%</button></div>
+  </div>
+
+  <!-- Game 4 -->
+  <div class="g">
+    <h4>4. Spin Your Treat For Today 🎁</h4>
+    <p>Tap below to unlock what I owe you today!</p>
+    <div class="res" id="tBox">Tap button below ✨</div>
+    <button type="button" class="btn" onclick="spin()">Unlock Treat 🎡</button>
+  </div>
+
+  <!-- Final Question -->
+  <div class="g" style="background:#fff8f9;border-color:#ffb3c1">
+    <h4>Maaf kar diya na, Tanishi? 🥺</h4>
+    <p>Let's talk nicely today?</p>
+    <div class="arena" id="arena">
+      <button type="button" class="btn" id="yBtn" onclick="sayYes()">Yes, baat karte hain ❤️</button>
+      <button type="button" class="no" id="nBtn" onclick="moveNo()">No 😤</button>
+    </div>
+    <div id="nMsg" style="font-size:12.5px;color:#c9184a;font-weight:700;margin-top:6px"></div>
+    <div class="win" id="yMsg" style="font-size:14px">Thank you meri jaan! 🥰 Ab jaldi se ek cute sa reply kar do ❤️</div>
+  </div>
+</div>
+
+<script>
+var ctx=null,tm=null,on=false,ni=0,ns=[523,659,784,659,587,698,880,698];
+function playMusic(){
+  var b=document.getElementById("mBtn");
+  if(!on){
+    if(!ctx)ctx=new(window.AudioContext||window.webkitAudioContext)();
+    if(ctx.state==="suspended")ctx.resume();
+    on=true;b.textContent="Pause ⏸️";
+    tm=setInterval(function(){
+      var o=ctx.createOscillator(),g=ctx.createGain();
+      o.frequency.value=ns[ni%ns.length];ni++;
+      g.gain.setValueAtTime(0.08,ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.5);
+      o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+0.5);
+    },550);
+  }else{on=false;b.textContent="Play ▶️";clearInterval(tm);}
+}
+var c1=0;
+function pop(b){if(b.classList.contains("done"))return;b.classList.add("done");b.textContent="❤️";c1++;document.getElementById("s1").textContent=c1;if(c1===10)document.getElementById("w1").style.display="block";}
+function rst1(){c1=0;document.getElementById("s1").textContent="0";document.getElementById("w1").style.display="none";document.querySelectorAll("#g1 .tile").forEach(function(b){b.classList.remove("done");b.textContent="😤";});}
+
+var spot=Math.floor(Math.random()*10),c2=0,done2=false;
+function kiss(b,i){if(done2||b.classList.contains("done"))return;b.classList.add("done");c2++;document.getElementById("s2").textContent=c2;if(i===spot){b.textContent="💋";done2=true;document.getElementById("w2").style.display="block";}else{b.textContent="🐻";}}
+function rst2(){spot=Math.floor(Math.random()*10);c2=0;done2=false;document.getElementById("s2").textContent="0";document.getElementById("w2").style.display="none";document.querySelectorAll("#g2 .tile").forEach(function(b){b.classList.remove("done");b.textContent="🎁";});}
+
+var lv=15;
+function addLove(){lv=Math.min(100,lv+20);document.getElementById("s3").textContent=lv;document.getElementById("fill").style.width=lv+"%";if(lv>=100)document.getElementById("w3").style.display="block";}
+
